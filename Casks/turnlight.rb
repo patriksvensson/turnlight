@@ -1,6 +1,6 @@
 cask "turnlight" do
-  version "1.0.0"
-  sha256 "6b3910dfa77fc4ab91f208e921c25273ce6b0968153e520b157f59f4800325cd"
+  version "1.0.1"
+  sha256 "32ef264dbd209b79ecdb611c33cac67f942b5c65eb937358dcde49e1ea943c52"
 
   url "https://github.com/patriksvensson/turnlight/releases/download/#{version}/Turnlight-osx-Portable.zip"
   name "Turnlight"
