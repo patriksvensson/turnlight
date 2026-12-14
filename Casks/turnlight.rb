@@ -9,7 +9,7 @@ cask "turnlight" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Turnlight.app"
   binary "#{appdir}/Turnlight.app/Contents/Helpers/turnlight"
